@@ -16,6 +16,21 @@ The wiring diagram (screenshot in the assembly section below) is made in EasyEDA
 
 [Working Demo Video](https://youtu.be/sWlcDrYsJ28)
 
+## Controls
+Move the left joystick back and forth to move the car back and forth.
+Move the right joystick sideways to rotate the car in place.
+Move both joysticks at once to steer the car smoothly, moving the right joystick more reduces the steering radius.
+
+To switch to gyro mode, press the button on the top-left of the remote. Tilt the remote back and forth, and sideways to drive and steer.
+
+Rotate the potentiometer to control the maximum speed.
+
+Press the left joystick to toggle the headlights.
+
+### Camera setup
+Turn on the camera power button on the car. Connect your device via Wi-Fi. Enter the broadcast address in ur browser acquired by printing the AP mode address to the serial monitor. For e.g. http://192.168.4.1/. Click the start stream button to watch the live video stream.
+
+---
 ## Bill of Materials:
 | Component                                | Quantity | Price (USD) | Source                                                                                                                                      |
 |------------------------------------------|----------|-------------|---------------------------------------------------------------------------------------------------------------------------------------------|
