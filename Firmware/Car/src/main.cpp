@@ -82,9 +82,6 @@ void setup() {
    pinMode(motorBS, OUTPUT);
    pinMode(headlight, OUTPUT);
 
-   // esp_task_wdt_init(1, true);
-   // esp_err_t r = esp_task_wdt_init(2, true);
-
    WiFi.mode(WIFI_STA);
    esp_wifi_set_ps(WIFI_PS_NONE);
    esp_wifi_set_channel(1, WIFI_SECOND_CHAN_NONE);
@@ -100,7 +97,6 @@ void setup() {
 
 void loop() {
    // // stop the car if the connection is lost for more than 300ms
-   // esp_task_wdt_reset();
    if (!firstPacketReceived || millis() - lastPacketTime > 600) {
       curR = 0, curL = 0;
       digitalWrite(standby, LOW);
@@ -108,9 +104,6 @@ void loop() {
       driveLeftMotor(0);
       digitalWrite(headlight, LOW);
       Serial.println("Connection lost");
-      // if (millis() - lastPacketTime > 1000 && firstPacketReceived) {
-      //    ESP.restart();
-      // }
       return;
    }
    digitalWrite(standby, HIGH);
